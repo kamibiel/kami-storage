@@ -1,0 +1,1 @@
+Bigger stacks (up to 9999), Huge chests (same sizes as Better Storages Huge) or x2-x10, pallets x2-x10, and logs, stems and grass planks in the backpack. Sizes are set before your save loads. Pure UE4SS Lua.
